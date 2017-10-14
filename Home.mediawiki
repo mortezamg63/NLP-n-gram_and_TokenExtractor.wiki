@@ -16,5 +16,7 @@ In addition to tags, there are some special characters that are in HTML source c
 ### Implementation Concepts in preprocessing
 After extracting the text from HTML file, tockens must be extracted as. For this case, I have used DFA model that is shown in the following picture.
 
+![DFA model for token extraction in n-gram project](https://user-images.githubusercontent.com/15813546/31577835-909fceda-b122-11e7-92a9-bfaf77173e20.jpg)
+
 Some problems in signs must be considered because they can have several roles in sentences or texts. For instance, dot can be used as end of sentence or it can be used to write the name of a person shortly (D.  Copperfield). Also, dot is used in separating float numbers (pi=3.14). Also,  negative sign is a multipurpose sign. To mitigate the problem, I have considered some contracts to remove conflicts. For instance, I have considered the dot has only one role as end of sentence. In other words, the multipurpose signs have one role in my implementation.
 
