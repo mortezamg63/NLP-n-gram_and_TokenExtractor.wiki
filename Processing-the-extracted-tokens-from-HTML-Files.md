@@ -19,4 +19,4 @@ Bigram measure probability of occuring two words together in the text. So it com
 
 ![equation3](https://user-images.githubusercontent.com/15813546/31579362-7e033b6c-b141-11e7-8038-82e1e369660f.jpg)
 
-In contrast to basic concepts of n-gram that is described until here, it must be mentioned that I used a different version of bigram and trigram in this project. In bigram I divided number of repetition of two words together by the number of occurance of all tokens in the text. The same approach is used in trigram.
+In contrast to basic concepts of n-gram that are described until here, it must be mentioned that I used a different version of bigram and trigram in this project. In bigram I divided number of repetition of two words together by the number of occurance of all tokens in the text. The same approach is used in trigram.
