@@ -7,10 +7,10 @@ it is considered some characters that are used in texts. I categorized them as f
 
 
 ### Table1. Categories 
-| Category  | Type |Desc
+| Category  | instances |Desc
 | ------------- | ------------- |---|
-| Words  | Persian and English alphabets  |---|
-| Digits  | Persian and English numbers  |---|
+| Words  | Persian and English alphabets  | |
+| Digits  | Persian and English numbers  | |
 | End marks  | -؟-!-:-;  | signs that are used at the end of sentences |
 | Signs  | @#$%&…  | separators |
 
