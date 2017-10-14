@@ -7,7 +7,7 @@ it is considered some characters that are used in texts. I categorized them as f
 
 
 ### Table1. Categories 
-| Category  | instances |Desc
+| Category  | Instances |Desc
 | ------------- | ------------- |---|
 | Words  | Persian and English alphabets  | |
 | Digits  | Persian and English numbers  | |
