@@ -34,3 +34,6 @@ Some problems in signs must be considered because they can have several roles in
 
 As mentioned for purpose of simplicity, when a digit is entered in DFA and a dot is entered after that, the machine change the state to sef because it consideres that the dot is end of sign. Then all tockens which have seen til now are stored in memory for processing using n-gram. 
 Notice: at first all tokens are stored separately, then the whole of sentence is stored after entering the dot as end sign.
+
+***
+[Processing the extracted tokens from HTML Files](https://github.com/mortezamg63/NLP-n-gram_and_TokenExtractor/wiki/Processing-the-extracted-tokens-from-HTML-Files)
