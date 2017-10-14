@@ -3,9 +3,10 @@ It is considered to preprocess HTML files. For this purpose, at first,  header s
 In addition to tags, there are some special characters that are in HTML source code, but they are not shown in web browsers. Therefore, these characters must be removed; however, I consider to remove the most familiar characters because all of them are not familiar for me.
 
 ### Some contracts
- it is considered some characters that are used in texts. I categorized them as following table.
+it is considered some characters that are used in texts. I categorized them as following table.
 
 
+### Table1. Categories 
 | Category  | Type |Desc
 | ------------- | ------------- |---|
 | Words  | Persian and English alphabets  |---|
@@ -18,5 +19,18 @@ After extracting the text from HTML file, tockens must be extracted as. For this
 
 ![DFA model for token extraction in n-gram project](https://user-images.githubusercontent.com/15813546/31577835-909fceda-b122-11e7-92a9-bfaf77173e20.jpg)
 
+The DFA machine has four state for accepting tokens, each one accept one category as it is mentioned in Table1. 
+
+A)swf state accepts words.
+
+B) sdf state accepts digits.
+
+C) sef state accepts sentence.
+
+D) ssf state accepts signs.
+
+
 Some problems in signs must be considered because they can have several roles in sentences or texts. For instance, dot can be used as end of sentence or it can be used to write the name of a person shortly (D.  Copperfield). Also, dot is used in separating float numbers (pi=3.14). Also,  negative sign is a multipurpose sign. To mitigate the problem, I have considered some contracts to remove conflicts. For instance, I have considered the dot has only one role as end of sentence. In other words, the multipurpose signs have one role in my implementation.
 
+As mentioned for purpose of simplicity, when a digit is entered in DFA and a dot is entered after that, the machine change the state to sef because it consideres that the dot is end of sign. Then all tockens which have seen til now are stored in memory for processing using n-gram. 
+Notice: at first all tokens are stored separately, then the whole of sentence is stored after entering the dot as end sign.
