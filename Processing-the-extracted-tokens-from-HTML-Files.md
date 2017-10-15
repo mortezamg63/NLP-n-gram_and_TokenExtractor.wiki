@@ -54,3 +54,11 @@ Furthermore, It is possible to copy other text in the program and verify it base
 ![second-way-test-bigram](https://user-images.githubusercontent.com/15813546/31579621-a0f3ef72-b146-11e7-9f62-c807521b6e46.jpg)
 
 ![second-way-test-trigram](https://user-images.githubusercontent.com/15813546/31579623-b629bf7a-b146-11e7-9af6-4997b5ae59d5.jpg)
+
+### Normalization
+
+when a sentence is bigger, the probability for that sentence reduces because of multiplying more n-grams or P(wi|wi-1,wi-2). Therefore, for longer sentences the n-gram may result lower probability. In order to remove this effect, it is necessary to do Normalization.
+
+### Observation and Result
+
+Any change in corpus or new text in test phase results probability of zero because of small corpus that is used for computing n-grams. Therefore, it is needed to use a bigger text before testing. However, the bigger text needs more time for process and computing n-grams.
