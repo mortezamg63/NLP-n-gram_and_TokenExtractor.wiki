@@ -61,4 +61,4 @@ when a sentence is bigger, the probability for that sentence reduces because of 
 
 ### Observation and Result
 
-As you can see in above pictures, any change in corpus or new text in test phase results probability of zero because of small corpus that is used for computing n-grams. Therefore, it is needed to use a bigger text before testing. However, the bigger text needs more time for process and computing n-grams.
+As you can see in above pictures, any change in corpus or new text (extracted from html file) in test phase results probability of zero because of small corpus that is used for computing n-grams. Therefore, it is needed to use a bigger corpus in the first phase to use larger corpus including  more sentences. However, the larger corpus needs more time for processing and computing n-grams.
