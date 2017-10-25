@@ -57,7 +57,7 @@ Furthermore, It is possible to copy other text in the program and verify it base
 
 ### Normalization
 
-when a sentence is bigger, the probability for that sentence reduces because of multiplying more n-grams or P(wi|wi-1,wi-2). Therefore, for longer sentences the n-gram may result lower probability. In order to remove this effect, it is necessary to do Normalization.
+when a sentence is bigger, the probability for that sentence reduces because of multiplying more n-grams or P(wi|wi-1,wi-2). Therefore, for longer sentences the n-gram may result lower probability. In order to remove this effect, it is necessary to apply Normalization.
 
 ### Observation and Result
 
