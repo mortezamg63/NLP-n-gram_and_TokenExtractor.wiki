@@ -1,8 +1,8 @@
 ## Phase2: n-gram
 
-At first, it must mentioned that n-gram with n equal to one, two and three is called unigram, bigram and trigram respectively. If n is greater than 3, it is called n-gram.
+At first, it must be mentioned that n-gram with n equal to one, two and three is called unigram, bigram and trigram respectively. If n is greater than 3, it is called n-gram.
 
-The n-gram model is used to predict the next word in a sentence and verify accuracy of a sentence. It uses to verify whether the words in a sentence are in the correct places and sequences. Also it uses n-1 previous words to obtain probability of the next word in sequence of words in a sentence.  In other words, x(i) is predicted by x(i-1), ..., x(i-n), which is shown as following equation. In this method, it is assumed that each word depends on n-1 previous words. This chain model is used to correct mistakes in language.
+The n-gram model is used to predict the next word in a sentence and verify accuracy of a sentence. It is used to verify whether the words in a sentence are in the correct places and sequences. Also it uses n-1 previous words to obtain probability of the next word in sequence of words in a sentence.  In other words, x(i) is predicted by x(i-1), ..., x(i-n), which is shown as following equation. In this method, each word depends on n-1 previous words. This chain-like model is used to correct mistakes in language. It is a basic implementation; however, lots of new ideas and improvements are proposed so far.
 
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/15813546/31579370-c98c1202-b141-11e7-865c-a1aeb9a77f40.jpg">
