@@ -14,12 +14,12 @@ it is considered some characters that are used in texts. I categorized them as f
 | End marks  | -؟-!-:-;  | signs that are used at the end of sentences |
 | Signs  | @#$%&…  | separators |
 
-### Implementation Concepts in preprocessing
-After extracting the text from HTML file, tockens must be extracted as. For this case, I have used DFA model that is shown in the following picture.
+### Implementing Concepts in preprocessing
+After extracting the text from HTML file, tokens must be extracted. I have used DFA model that is shown in the following picture.
 
 ![DFA model for token extraction in n-gram project](https://user-images.githubusercontent.com/15813546/31577835-909fceda-b122-11e7-92a9-bfaf77173e20.jpg)
 
-The DFA machine has four state for accepting tokens, each one accept one category as it is mentioned in Table1. 
+The DFA machine has four states for accepting tokens, each one accepts a category as it is mentioned in Table1. 
 
 A)swf state accepts words.
 
@@ -30,10 +30,10 @@ C) sef state accepts sentence.
 D) ssf state accepts signs.
 
 
-Some problems in signs must be considered because they can have several roles in sentences or texts. For instance, dot can be used as end of sentence or it can be used to write the name of a person shortly (D.  Copperfield). Also, dot is used in separating float numbers (pi=3.14). Also,  negative sign is a multipurpose sign. To mitigate the problem, I have considered some contracts to remove conflicts. For instance, I have considered the dot has only one role as end of sentence. In other words, the multipurpose signs have one role in my implementation.
+Some problems in signs must be considered because they can have several roles in sentences or texts. For instance, dot can be used as end of sentence or it can be used to write the name of a person shortly (D.  Copperfield). Also, dot is used in separating float numbers (pi=3.14). Negative sign is a multipurpose sign too. To mitigate the problem, I have considered some contracts to remove conflicts. For instance, I have considered the dot has only one role as end of the sentence. In other words, the multipurpose signs have one role in the contract and implementation.
 
-As mentioned for purpose of simplicity, when a digit is entered in DFA and a dot is entered after that, the machine change the state to sef because it consideres that the dot is end of sign. Then all tockens which have seen til now are stored in memory for processing using n-gram. 
-Notice: at first all tokens are stored separately, then the whole of sentence is stored after entering the dot as end sign.
+For purpose of simplicity, when a digit is entered in DFA and a dot is entered after that, the machine change the state to sef because it considers that the dot is end of sign. Then all tokens which have seen till now are stored in memory for processing using n-gram. 
+Notice: at first all tokens are stored separately, then the whole of sentence is stored after entering the dot as the end sign.
 
 ***
 [Processing the extracted tokens from HTML Files](https://github.com/mortezamg63/NLP-n-gram_and_TokenExtractor/wiki/Processing-the-extracted-tokens-from-HTML-Files)
